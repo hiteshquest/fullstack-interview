@@ -1,0 +1,49 @@
+# Server .gitignore for Node/Express
+
+# dependencies
+node_modules/
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# runtime data
+pids
+*.pid
+*.seed
+
+# environment
+.env
+.env.local
+
+# build
+dist/
+coverage/
+
+# editor/OS
+.DS_Store
+.vscode/
+.idea/
+
+# misc
+*.tgz# Node
+node_modules/
+npm-debug.log*
+
+# Logs
+logs
+*.log
+
+# Env
+.env
+.env.*
+
+# Build / runtime
+/tmp
+/dist
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
